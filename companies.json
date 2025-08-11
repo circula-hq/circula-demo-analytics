@@ -1,0 +1,110 @@
+[
+  {
+    "company_id": "C001",
+    "company_name": "Acme Manufacturing",
+    "subscription_type": "Free",
+    "plan_start_date": "2025-04-01",
+    "users_estimate": 523,
+    "has_invoice_addon": false,
+    "addon_user_count": 0
+  },
+  {
+    "company_id": "C002",
+    "company_name": "BlueWave Logistics",
+    "subscription_type": "Premium",
+    "plan_start_date": "2025-04-24",
+    "users_estimate": 287,
+    "has_invoice_addon": true,
+    "addon_user_count": 75
+  },
+  {
+    "company_id": "C003",
+    "company_name": "Nimbus Retail",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-04-04",
+    "users_estimate": 118,
+    "has_invoice_addon": true,
+    "addon_user_count": 11
+  },
+  {
+    "company_id": "C004",
+    "company_name": "Orion Health",
+    "subscription_type": "Premium",
+    "plan_start_date": "2025-05-19",
+    "users_estimate": 378,
+    "has_invoice_addon": true,
+    "addon_user_count": 61
+  },
+  {
+    "company_id": "C005",
+    "company_name": "Vertex Finance",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-05-03",
+    "users_estimate": 127,
+    "has_invoice_addon": true,
+    "addon_user_count": 26
+  },
+  {
+    "company_id": "C006",
+    "company_name": "Cobalt Energy",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-03-01",
+    "users_estimate": 203,
+    "has_invoice_addon": false,
+    "addon_user_count": 59
+  },
+  {
+    "company_id": "C007",
+    "company_name": "Quanta Labs",
+    "subscription_type": "Premium",
+    "plan_start_date": "2025-06-17",
+    "users_estimate": 162,
+    "has_invoice_addon": false,
+    "addon_user_count": 16
+  },
+  {
+    "company_id": "C008",
+    "company_name": "Harbor Services",
+    "subscription_type": "Free",
+    "plan_start_date": "2025-05-22",
+    "users_estimate": 514,
+    "has_invoice_addon": false,
+    "addon_user_count": 0
+  },
+  {
+    "company_id": "C009",
+    "company_name": "Atlas Foods",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-05-02",
+    "users_estimate": 364,
+    "has_invoice_addon": false,
+    "addon_user_count": 72
+  },
+  {
+    "company_id": "C010",
+    "company_name": "Zenith Media",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-04-03",
+    "users_estimate": 65,
+    "has_invoice_addon": false,
+    "addon_user_count": 18
+  },
+  {
+    "company_id": "C011",
+    "company_name": "Praxis Plastics",
+    "subscription_type": "Free",
+    "plan_start_date": "2025-04-09",
+    "users_estimate": 434,
+    "has_invoice_addon": false,
+    "addon_user_count": 0
+  },
+  {
+    "company_id": "C012",
+    "company_name": "Evergreen Recycling",
+    "subscription_type": "Standard",
+    "plan_start_date": "2025-06-25",
+    "users_estimate": 308,
+    "has_invoice_addon": false,
+    "addon_user_count": 34
+  }
+]

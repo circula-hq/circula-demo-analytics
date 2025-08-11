@@ -1,0 +1,386 @@
+[
+  {
+    "company_id": "C001",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C001",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C001",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C001",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C002",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2625000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2720000
+  },
+  {
+    "company_id": "C002",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2625000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2720000
+  },
+  {
+    "company_id": "C002",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2625000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2720000
+  },
+  {
+    "company_id": "C002",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2625000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2720000
+  },
+  {
+    "company_id": "C003",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 275000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 335000
+  },
+  {
+    "company_id": "C003",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 275000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 335000
+  },
+  {
+    "company_id": "C003",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 275000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 335000
+  },
+  {
+    "company_id": "C003",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 275000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 335000
+  },
+  {
+    "company_id": "C004",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2135000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2230000
+  },
+  {
+    "company_id": "C004",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2135000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2230000
+  },
+  {
+    "company_id": "C004",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2135000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2230000
+  },
+  {
+    "company_id": "C004",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 2135000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 2230000
+  },
+  {
+    "company_id": "C005",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 650000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 710000
+  },
+  {
+    "company_id": "C005",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 650000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 710000
+  },
+  {
+    "company_id": "C005",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 650000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 710000
+  },
+  {
+    "company_id": "C005",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 650000,
+    "invoice_addon_mrr_ngn": 20000,
+    "amount_ngn": 710000
+  },
+  {
+    "company_id": "C006",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1475000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1515000
+  },
+  {
+    "company_id": "C006",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1475000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1515000
+  },
+  {
+    "company_id": "C006",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1475000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1515000
+  },
+  {
+    "company_id": "C006",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1475000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1515000
+  },
+  {
+    "company_id": "C007",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 560000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 635000
+  },
+  {
+    "company_id": "C007",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 560000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 635000
+  },
+  {
+    "company_id": "C007",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 560000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 635000
+  },
+  {
+    "company_id": "C007",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 75000,
+    "addon_users_mrr_ngn": 560000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 635000
+  },
+  {
+    "company_id": "C008",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C008",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C008",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C008",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C009",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1800000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1840000
+  },
+  {
+    "company_id": "C009",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1800000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1840000
+  },
+  {
+    "company_id": "C009",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1800000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1840000
+  },
+  {
+    "company_id": "C009",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 1800000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 1840000
+  },
+  {
+    "company_id": "C010",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 450000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 490000
+  },
+  {
+    "company_id": "C010",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 450000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 490000
+  },
+  {
+    "company_id": "C010",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 450000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 490000
+  },
+  {
+    "company_id": "C010",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 450000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 490000
+  },
+  {
+    "company_id": "C011",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C011",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C011",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C011",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 0,
+    "addon_users_mrr_ngn": 0,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 0
+  },
+  {
+    "company_id": "C012",
+    "invoice_date": "2025-05-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 850000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 890000
+  },
+  {
+    "company_id": "C012",
+    "invoice_date": "2025-06-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 850000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 890000
+  },
+  {
+    "company_id": "C012",
+    "invoice_date": "2025-07-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 850000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 890000
+  },
+  {
+    "company_id": "C012",
+    "invoice_date": "2025-08-01",
+    "base_mrr_ngn": 40000,
+    "addon_users_mrr_ngn": 850000,
+    "invoice_addon_mrr_ngn": 0,
+    "amount_ngn": 890000
+  }
+]

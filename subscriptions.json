@@ -1,0 +1,122 @@
+[
+  {
+    "company_id": "C001",
+    "subscription_type": "Free",
+    "base_monthly_fee_ngn": 0,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 0,
+    "addon_user_count": 0,
+    "addon_users_mrr_ngn": 0
+  },
+  {
+    "company_id": "C002",
+    "subscription_type": "Premium",
+    "base_monthly_fee_ngn": 75000,
+    "has_invoice_addon": true,
+    "invoice_addon_fee_ngn": 20000,
+    "addon_user_rate_ngn": 35000,
+    "addon_user_count": 75,
+    "addon_users_mrr_ngn": 2625000
+  },
+  {
+    "company_id": "C003",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": true,
+    "invoice_addon_fee_ngn": 20000,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 11,
+    "addon_users_mrr_ngn": 275000
+  },
+  {
+    "company_id": "C004",
+    "subscription_type": "Premium",
+    "base_monthly_fee_ngn": 75000,
+    "has_invoice_addon": true,
+    "invoice_addon_fee_ngn": 20000,
+    "addon_user_rate_ngn": 35000,
+    "addon_user_count": 61,
+    "addon_users_mrr_ngn": 2135000
+  },
+  {
+    "company_id": "C005",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": true,
+    "invoice_addon_fee_ngn": 20000,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 26,
+    "addon_users_mrr_ngn": 650000
+  },
+  {
+    "company_id": "C006",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 59,
+    "addon_users_mrr_ngn": 1475000
+  },
+  {
+    "company_id": "C007",
+    "subscription_type": "Premium",
+    "base_monthly_fee_ngn": 75000,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 35000,
+    "addon_user_count": 16,
+    "addon_users_mrr_ngn": 560000
+  },
+  {
+    "company_id": "C008",
+    "subscription_type": "Free",
+    "base_monthly_fee_ngn": 0,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 0,
+    "addon_user_count": 0,
+    "addon_users_mrr_ngn": 0
+  },
+  {
+    "company_id": "C009",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 72,
+    "addon_users_mrr_ngn": 1800000
+  },
+  {
+    "company_id": "C010",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 18,
+    "addon_users_mrr_ngn": 450000
+  },
+  {
+    "company_id": "C011",
+    "subscription_type": "Free",
+    "base_monthly_fee_ngn": 0,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 0,
+    "addon_user_count": 0,
+    "addon_users_mrr_ngn": 0
+  },
+  {
+    "company_id": "C012",
+    "subscription_type": "Standard",
+    "base_monthly_fee_ngn": 40000,
+    "has_invoice_addon": false,
+    "invoice_addon_fee_ngn": 0,
+    "addon_user_rate_ngn": 25000,
+    "addon_user_count": 34,
+    "addon_users_mrr_ngn": 850000
+  }
+]
